@@ -1,0 +1,23 @@
+---
+import Layout from '../../layouts/Layout.astro';
+// Astro usa import.meta.glob para leer los archivos
+const recetas = Object.values(import.meta.glob('./*.md', { eager: true }));
+---
+
+<Layout title="Recetario - El Cacareo">
+    <a href="/" class="back-button" style="display: inline-block; margin-bottom: 2rem; color: #2b2b2b; font-family: 'Inter', sans-serif; font-weight: 500; font-size: 0.9rem; text-decoration: none; border: 1px solid #2b2b2b; padding: 0.4rem 1.2rem;">&larr; Volver al inicio</a>
+
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; color: #1a1a1a; margin-top: 0; text-align: center; border-bottom: 4px double #2b2b2b; padding-bottom: 1rem; margin-bottom: 2rem;">Nuestro Recetario</h2>
+    
+    <div style="text-align: left;">
+        <ul style="list-style-type: none; padding: 0;">
+            {recetas.map((receta) => (
+                <li style="margin-bottom: 1rem; border-bottom: 1px dashed #ccc; padding-bottom: 0.5rem;">
+                    <a href={receta.url} style="color: #1a1a1a; text-decoration: none; font-size: 1.2rem; font-family: 'Playfair Display', serif; font-weight: bold;">
+                        🥚 {receta.frontmatter?.title || 'Receta sin título'}
+                    </a>
+                </li>
+            ))}
+        </ul>
+    </div>
+</Layout>

@@ -1,0 +1,78 @@
+---
+import Layout from './Layout.astro';
+const { frontmatter } = Astro.props;
+---
+
+<Layout title={frontmatter.title}>
+    <article class="receta-content">
+        <slot />
+        
+        <div style="margin-top: 3rem; text-align: center;">
+            <a href="/recetas" class="back-button">&larr; Volver al menú de recetas</a>
+        </div>
+    </article>
+</Layout>
+
+<style is:global>
+    .receta-content table {
+        width: 100%;
+        table-layout: fixed;
+        border-collapse: collapse;
+        margin-top: 1rem;
+        margin-bottom: 2rem;
+    }
+    
+    .receta-content th, .receta-content td {
+        border: 1px solid var(--border-color);
+        padding: 0.8rem;
+        text-align: left;
+    }
+
+    .receta-content th {
+        background-color: transparent;
+        color: var(--text-color);
+        font-family: 'Playfair Display', serif;
+        font-size: 1.25rem;
+        font-weight: bold;
+    }
+
+    .receta-content h1 {
+        font-size: 3rem;
+        margin-bottom: 1.5rem;
+        text-align: center;
+        line-height: 1.1;
+    }
+
+    .receta-content h2 {
+        font-size: 2.2rem;
+        margin-top: 2.5rem;
+        margin-bottom: 1rem;
+        border-bottom: 1px solid var(--border-color);
+        padding-bottom: 0.5rem;
+    }
+
+    .receta-content h5 {
+        font-family: 'Playfair Display', serif;
+        font-size: 1.2rem;
+        color: var(--accent-color);
+        margin-top: 1.5rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .back-button {
+        display: inline-block;
+        color: var(--text-color);
+        font-family: 'Inter', sans-serif;
+        font-weight: 500;
+        font-size: 0.9rem;
+        text-decoration: none;
+        border: 1px solid var(--border-color);
+        padding: 0.6rem 1.5rem;
+        transition: all 0.3s ease;
+    }
+    
+    .back-button:hover {
+        background: var(--text-color);
+        color: #fdfbf7;
+    }
+</style>
