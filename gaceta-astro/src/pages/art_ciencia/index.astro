@@ -1,35 +1,25 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+// Cargamos dinámicamente los artículos markdown (.md)
+const articulos = Object.values(import.meta.glob('./*.md', { eager: true })).filter((file: any) => !file.file.includes('_template_articulos.md'));
 ---
 
 <Layout title="La ciencia detrás del huevo">
-  <main class="container mx-auto px-4 py-8">
-    <h1 class="text-4xl font-bold mb-6 text-center text-[#ff6b6b]">La Ciencia Detrás del Huevo</h1>
-    
-    <article class="prose lg:prose-xl mx-auto">
-      <p class="lead">
-        Descubre los secretos químicos y biológicos que hacen del huevo uno de los ingredientes más fascinantes de la cocina y la naturaleza.
-      </p>
+  <main class="container mx-auto px-4 py-8" style="max-width: 800px;">
+    <a href="/" class="back-button" style="display: inline-block; margin-bottom: 2rem; color: #2b2b2b; font-family: 'Inter', sans-serif; font-weight: 500; font-size: 0.9rem; text-decoration: none; border: 1px solid #2b2b2b; padding: 0.4rem 1.2rem;">&larr; Volver al inicio</a>
 
-      <section class="mt-8">
-        <h2>Estructura y Composición</h2>
-        <p>
-          Pronto exploraremos cómo las proteínas, grasas y el agua interactúan dentro de esta increíble maravilla biológica...
-        </p>
-      </section>
-      
-      <section class="mt-8">
-        <h2>Reacciones Culinarias</h2>
-        <p>
-          ¿Por qué cambian de color al cocinarlos? ¿Qué sucede durante la coagulación térmica? Mantente atento a nuestras próximas investigaciones.
-        </p>
-      </section>
-    </article>
+    <h1 class="text-4xl font-bold mb-6 text-center text-[#ff6b6b]" style="font-family: 'Playfair Display', serif; border-bottom: 4px double #2b2b2b; padding-bottom: 1rem;">La Ciencia Detrás del Huevo</h1>
+    
+    <div style="text-align: left; margin-top: 2rem;">
+      <ul style="list-style-type: none; padding: 0;">
+          {articulos.map((articulo: any) => (
+              <li style="margin-bottom: 1rem; border-bottom: 1px dashed #ccc; padding-bottom: 0.5rem;">
+                  <a href={articulo.url} style="color: #1a1a1a; text-decoration: none; font-size: 1.2rem; font-family: 'Playfair Display', serif; font-weight: bold;">
+                      🔬 {articulo.frontmatter?.title || 'Artículo sin título'}
+                  </a>
+              </li>
+          ))}
+      </ul>
+    </div>
   </main>
 </Layout>
-
-<style>
-  main {
-    max-width: 800px;
-  }
-</style>
