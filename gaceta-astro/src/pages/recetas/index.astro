@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 // Astro usa import.meta.glob para leer los archivos
-const recetas = Object.values(import.meta.glob('./*.md', { eager: true }));
+const recetas = Object.values(import.meta.glob('./*.md', { eager: true })).filter((file: any) => !file.file.includes('_template_recetas.md'));
 ---
 
 <Layout title="Recetario - El Cacareo">
