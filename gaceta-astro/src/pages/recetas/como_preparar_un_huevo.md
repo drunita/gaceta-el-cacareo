@@ -15,9 +15,8 @@ La tabla a continuación es una guía práctica que desglosa según los tiempos 
 | :--- | :--- | :--- |
 | **1 a 3 min** | El huevo está prácticamente crudo; la clara empieza a opacarse ligeramente pero no sostiene su forma. | Como agente emulsionante en salsas para pastas o aderezos donde el huevo se integra crudo/tibio. |
 | **4 a 5 min** | Clara casi totalmente opaca pero translúcida cerca de la yema; la yema ha ganado temperatura, pero sigue líquida. | Topping para vegetales blanqueados, sopas de fideos o para comer en copa con cuchara. |
-| **5.5 a 6 min** | Clara opaca, aunque aún muy tierna; la yema se ha entibiado y mantiene una textura fluida. | Desayunos e ideal para mojar pan o tostadas. |
-| **6.5 a 7 min** | Clara firme y opaca; la yema está caliente, muy viscosa y empieza a tomar firmeza en los bordes. | Desayunos y perfecto como topping de sopas, ramen, cuencos de arroz (donburi) o tostadas con aguacate. |
-| **7.5 a 8 min** | Clara totalmente cocida y firme; la yema está cremosa y melosa en el centro. | Desayunos, ensaladas templadas y aperitivos. |
+| **6 min** | Clara firme y opaca; la yema se torna viscosa, toma firmeza en los bordes pero se mantiene fluida en el centro. | Desayunos e ideal para mojar pan o tostadas. |
+| **8 min** | Clara firme y opaca; yema consistente en los extremos, pero ligeramente cremosa en el centro. | Desayunos, ensaladas, sándwiches o bocadillos. |
 | **8.5 a 9.5 min** | Clara firme; yema consistente en los extremos, pero ligeramente cremosa en el centro. | Desayunos, ensaladas, sándwiches o bocadillos. |
 | **10 a 12 min** | **Huevo duro:** Clara firme; yema completamente cuajada, de color amarillo brillante y textura suave pero sólida. | Ensaladilla rusa, huevos rellenos, empanadas y ensaladas frías. |
 
